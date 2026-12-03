@@ -482,6 +482,15 @@ projects:
       - windows
       - mac
       - server
+      - name: School Management System
+    repo_url: https://github.com
+
+  date_added: 2026-12-04 01:41:00
+  desc: Self-hosted school management system and ERP built with Flask and MySQL/MariaDB for attendance, fees, exams, timetables, and role-based portals.
+  tags:
+  - internet
+  - server
+
   - name: Searx
     repo_url: https://github.com/asciimoo/searx
     docs_url: https://asciimoo.github.io/searx
